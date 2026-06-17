@@ -120,3 +120,26 @@ body {
   padding-left: 0;
   padding-right: 0;
 }
+
+.brand-text {
+  font-size: 1.3rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: #222;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect like modern apps */
+.navbar-brand:hover .brand-text {
+  color: #ff385c;
+  transform: scale(1.05);
+}
+
+.navbar-brand i {
+  transition: all 0.3s ease;
+}
+
+.navbar-brand:hover i {
+  transform: rotate(10deg);
+  color: #ff385c;
+}
